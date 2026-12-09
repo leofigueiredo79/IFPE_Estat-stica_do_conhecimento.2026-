@@ -9,7 +9,7 @@ def download_data(ticker:str)-> pd.dataFrame:
         ticker (str): Ticker name.
     """
     df = yf.download(
-        ticker = ticker,
+        tickers = ticker,
         multi_level_index = False
     ).reset_index()
 
